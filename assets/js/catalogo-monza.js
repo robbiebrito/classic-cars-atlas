@@ -23,8 +23,6 @@ yearNav.addEventListener('click', async event => {
   if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
 
   event.preventDefault();
-  const group = link.closest('details');
-  if (group) group.open = false;
   pendingSpec?.abort();
   const request = new AbortController();
   pendingSpec = request;
@@ -45,7 +43,8 @@ yearNav.addEventListener('click', async event => {
     yearNav.querySelector('[aria-current]')?.removeAttribute('aria-current');
     link.setAttribute('aria-current', 'true');
     catalogContent.removeAttribute('aria-busy');
-    catalogContent.focus();
+    catalogContent.focus({ preventScroll: true });
+    catalogContent.scrollIntoView({ block: 'start' });
   } catch {
     if (!request.signal.aborted) window.location.assign(link.href);
   }

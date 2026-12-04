@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=filtro-azul-15">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=largura-editorial">
   <script src="../assets/js/navegacao.js" defer></script>
   <title>Torque e potência | Classic Cars Atlas</title>
 </head>
@@ -64,48 +64,65 @@
     </div>
   </header>
   <main>
-    <header class="cover cover--spec cover--guide">
-      <h1>Torque e potência</h1>
-    </header>
-    <figure class="entry-photo">
-      <div class="photo-frame">
-        <img src="../assets/images/mustang-gt-1965.jpg" width="2816" height="2112" alt="Ford Mustang GT Fastback de 1965 na cor bordô">
+    <header class="cover cover--home article-cover">
+      <div class="article-intro">
+        <h1>Torque e potência</h1>
       </div>
-      <figcaption>
-        <strong>Ford Mustang GT Fastback de 1965, com motor V8 289</strong>
-        <span><a href="https://commons.wikimedia.org/wiki/File:Ford_Mustang_GT_Fastback_1965_(3).jpg">Sicnag · Wikimedia Commons</a>
-          · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span>
-      </figcaption>
-    </figure>
-    <article class="catalog guide">
-      <section aria-labelledby="potencia">
-        <h2 id="potencia">O que é potência?</h2>
-        <p>Potência é a rapidez com que um trabalho é realizado. No Sistema Internacional, é medida em watts (W). Nas fichas de carros, também aparece em cavalos-vapor (cv) ou em <em lang="en">horsepower</em> (hp).</p>
-        <p class="formula">1 hp ≈ 745,70 W ≈ 1,0139 cv</p>
-        <p>Quando uma força atua na direção de um movimento em linha reta, a potência é a força multiplicada pela velocidade. Isso vem de dividir o trabalho, que nesse caso é força × distância, pelo tempo.</p>
-        <p class="formula">Potência = força × velocidade linear</p>
-      </section>
-      <section aria-labelledby="torque">
-        <h2 id="torque">O que é torque?</h2>
-        <p>Durante a combustão, os gases no cilindro empurram o pistão. A biela transmite essa força ao virabrequim e produz torque, o efeito de uma força que tende a girar o eixo.</p>
-        <p class="formula">Torque = força × braço de alavanca</p>
-        <p>O braço de alavanca é a distância perpendicular entre o eixo de giro e a linha de ação da força. É o mesmo princípio da chave de roda. Com a mesma força, um braço de alavanca maior produz mais torque.</p>
-        <p>O torque é medido em newton-metro (N·m) ou em quilograma-força metro (kgf·m). O valor de 16,6 kgf·m da ficha do Monza equivale a aproximadamente 163 N·m.</p>
-      </section>
-      <section aria-labelledby="calculo">
-        <h2 id="calculo">Como calcular a potência do motor?</h2>
-        <p>Em um eixo giratório, a potência é o torque multiplicado pela velocidade angular. Uma volta corresponde a 2π radianos. Como a rotação do motor costuma ser dada em rotações por minuto (rpm), dividimos por 60 para obter rotações por segundo. Uma rotação por segundo corresponde a 1 Hz.</p>
-        <p class="formula">Potência (W) = torque (N·m) × (2π × rpm ÷ 60)</p>
-        <p>Por exemplo, se um motor entrega 160 N·m a 3.000 rpm, a potência nessa rotação é 160 × (2π × 3.000 ÷ 60) ≈ 50.265 W, ou 50,3 kW. Para aplicar a fórmula, use o torque medido na rotação escolhida.</p>
-      </section>
-      <section aria-labelledby="dinamometro">
-        <h2 id="dinamometro">Como as curvas são medidas?</h2>
-        <p>Veja também <a href="dinamometro.html">como surgiu e como funciona o dinamômetro</a>.</p>
-        <p>Um dinamômetro mede torque e rotação para calcular a potência. Repetindo a medição ao longo da faixa de rotações, é possível traçar as curvas de torque e potência.</p>
-        <p>Um dinamômetro de motor mede no eixo do motor. Um dinamômetro de rolos mede o que chega às rodas. A potência nas rodas costuma ser menor por causa das perdas na transmissão e em outros componentes.</p>
-      </section>
-      <a class="back" href="../automoveis/monza.html">Voltar ao catálogo do Monza</a>
-    </article>
+      <div class="home-feature">
+        <img src="../assets/images/mustang-gt-1965.jpg" width="2816" height="2112" alt="Ford Mustang GT Fastback de 1965 na cor bordô" aria-describedby="artigo-foto-credito">
+      </div>
+    </header>
+    <p class="article-credit" id="artigo-foto-credito">
+      <strong>Ford Mustang GT Fastback de 1965, com motor V8 289</strong>
+      <span><a href="https://commons.wikimedia.org/wiki/File:Ford_Mustang_GT_Fastback_1965_(3).jpg">Sicnag · Wikimedia Commons</a>
+        · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span>
+    </p>
+    <div class="article-layout">
+      <nav class="article-index" aria-label="Neste artigo">
+        <p>Neste artigo</p>
+        <ul>
+          <li><a href="#potencia">O que é potência?</a></li>
+          <li><a href="#torque">O que é torque?</a></li>
+          <li><a href="#calculo">Como calcular a potência do motor?</a></li>
+          <li><a href="#dinamometro">Como as curvas são medidas?</a></li>
+        </ul>
+      </nav>
+      <article class="catalog guide">
+        <section aria-labelledby="potencia">
+          <h2 id="potencia">O que é potência?</h2>
+          <p>Potência é a rapidez com que um trabalho é realizado. No Sistema Internacional, é medida em watts (W). Nas fichas de carros, também aparece em cavalos-vapor (cv) ou em <em lang="en">horsepower</em> (hp).</p>
+          <p class="formula">1 hp ≈ 745,70 W ≈ 1,0139 cv</p>
+          <p>Quando uma força atua na direção de um movimento em linha reta, a potência é a força multiplicada pela velocidade. Isso vem de dividir o trabalho, que nesse caso é força × distância, pelo tempo.</p>
+          <p class="formula">Potência = força × velocidade linear</p>
+          <p>Pense em dois carros subindo a mesma ladeira. Se exigirem a mesma força de tração e um mantiver o dobro da velocidade, ele entregará o dobro da potência às rodas naquele instante. Na estrada real, a força necessária também cresce com a velocidade porque o ar oferece mais resistência.</p>
+          <p class="source-note"><a href="https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9">NIST, conversões de potência e torque</a>.</p>
+        </section>
+        <section aria-labelledby="torque">
+          <h2 id="torque">O que é torque?</h2>
+          <p>Durante a combustão, os gases no cilindro empurram o pistão. A biela transmite essa força ao virabrequim e produz torque, o efeito de uma força que tende a girar o eixo.</p>
+          <p class="formula">Torque = força × braço de alavanca</p>
+          <p>O braço de alavanca é a distância perpendicular entre o eixo de giro e a linha de ação da força. É o mesmo princípio da chave de roda. Com a mesma força, um braço de alavanca maior produz mais torque.</p>
+          <p>O torque é medido em newton-metro (N·m) ou em quilograma-força metro (kgf·m). O valor de 16,6 kgf·m da ficha do Monza equivale a aproximadamente 163 N·m.</p>
+          <p>Na primeira marcha, a transmissão multiplica o torque que chega às rodas e reduz a velocidade com que elas giram. Uma redução total de 12:1 transforma 160 N·m no motor em 1.920 N·m no conjunto das rodas motrizes, antes das perdas. É por isso que o torque da ficha, sozinho, conta pouco sobre a força disponível em cada marcha.</p>
+        </section>
+        <section aria-labelledby="calculo">
+          <h2 id="calculo">Como calcular a potência do motor?</h2>
+          <p>Em um eixo giratório, a potência é o torque multiplicado pela velocidade angular. Uma volta corresponde a 2π radianos. Como a rotação do motor costuma ser dada em rotações por minuto (rpm), dividimos por 60 para obter rotações por segundo. Uma rotação por segundo corresponde a 1 Hz.</p>
+          <p class="formula">Potência (W) = torque (N·m) × (2π × rpm ÷ 60)</p>
+          <p>Por exemplo, se um motor entrega 160 N·m a 3.000 rpm, a potência nessa rotação é 160 × (2π × 3.000 ÷ 60) ≈ 50.265 W, ou 50,3 kW. Para aplicar a fórmula, use o torque medido na rotação escolhida.</p>
+          <p>Os picos da ficha aparecem em rotações diferentes. No Monza 2.0 a gasolina de 1996, os 16,6 kgf·m a 3.200 rpm equivalem a cerca de 54,6 kW, ou 74 cv, naquele ponto. A potência máxima publicada pela GM era de 110 cv a 5.600 rpm. O motor já entregava menos torque que no pico dos 3.200 rpm, mas fazia mais voltas por segundo e por isso produzia mais potência.</p>
+          <p class="source-note"><a href="https://monzaclubeoficial.com.br/wp-content/uploads/2024/11/monza-1996-1.pdf#page=82">GM do Brasil, dados do motor no manual do Monza 1996</a>.</p>
+        </section>
+        <section aria-labelledby="dinamometro">
+          <h2 id="dinamometro">Como as curvas são medidas?</h2>
+          <p>Veja também <a href="dinamometro.html">como surgiu e como funciona o dinamômetro</a>.</p>
+          <p>Um dinamômetro mede torque e rotação para calcular a potência. Repetindo a medição ao longo da faixa de rotações, é possível traçar as curvas de torque e potência.</p>
+          <p>Um dinamômetro de motor mede no eixo do motor. Um dinamômetro de rolos mede o que chega às rodas. A potência nas rodas costuma ser menor por causa das perdas na transmissão e em outros componentes.</p>
+          <p>Para entender uma retomada, procure o torque na faixa de rotação que o motor realmente usa naquela marcha. Um motor que já entrega boa parte do torque com o giro baixo pode reagir bem sem reduzir. Outro pode ter mais potência máxima e precisar de uma marcha mais curta para entrar na faixa em que rende melhor. A aceleração final também depende da massa do carro, das relações de câmbio e da aderência.</p>
+        </section>
+        <a class="back" href="../automoveis/monza.html">Voltar ao catálogo do Monza</a>
+      </article>
+    </div>
   </main>
 </body>
 </html>

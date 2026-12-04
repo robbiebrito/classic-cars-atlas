@@ -1,6 +1,6 @@
 const hoverDevice = window.matchMedia('(any-hover: hover)');
 
-for (const nav of document.querySelectorAll('.site-nav, .year-nav')) {
+for (const nav of document.querySelectorAll('.site-nav')) {
   for (const group of nav.querySelectorAll('details')) {
     group.addEventListener('pointerenter', event => {
       if (event.pointerType === 'mouse' && hoverDevice.matches) group.open = true;

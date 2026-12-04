@@ -222,9 +222,10 @@ function renderMonzaSpecs(root, url) {
     }
 
     const hasSpecs = year === 1995 && version === 'GLS 2.0';
-    root.querySelector('#ficha-status').textContent = hasSpecs
-      ? 'Especificações anotadas. Fonte a confirmar.'
-      : 'Potência, torque e demais valores desta configuração aguardam confirmação em documentação técnica.';
+    const status = root.querySelector('#ficha-status');
+    status.textContent = 'Especificações anotadas. Fonte a confirmar.';
+    status.hidden = !hasSpecs;
+    root.querySelector('#ficha').hidden = !hasSpecs;
     root.querySelector('#specs-1995').hidden = !hasSpecs;
   }
 
